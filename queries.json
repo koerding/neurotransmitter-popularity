@@ -1,0 +1,182 @@
+[
+  {
+    "name": "glutamate",
+    "group": "amino acid",
+    "query": "((\"glutamate\"[tiab] OR \"glutamic acid\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "GABA",
+    "group": "amino acid",
+    "query": "((\"GABA\"[tiab] OR \"gamma-aminobutyric acid\"[tiab] OR \"gamma aminobutyric acid\"[tiab] OR \"\u03b3-aminobutyric acid\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "glycine",
+    "group": "amino acid",
+    "query": "((\"glycine\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "D-serine",
+    "group": "amino acid",
+    "query": "((\"D-serine\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "taurine",
+    "group": "amino acid",
+    "query": "((\"taurine\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "dopamine",
+    "group": "monoamine",
+    "query": "((\"dopamine\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "serotonin",
+    "group": "monoamine",
+    "query": "((\"serotonin\"[tiab] OR \"5-hydroxytryptamine\"[tiab] OR (\"5-HT\"[tiab] AND (serotonin[tiab] OR receptor[tiab] OR neuron*[tiab] OR brain[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "norepinephrine",
+    "group": "monoamine",
+    "query": "((\"norepinephrine\"[tiab] OR \"noradrenaline\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "epinephrine",
+    "group": "monoamine",
+    "query": "((\"epinephrine\"[tiab] OR \"adrenaline\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "histamine",
+    "group": "monoamine",
+    "query": "((\"histamine\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "acetylcholine",
+    "group": "cholinergic",
+    "query": "((\"acetylcholine\"[tiab] OR (\"ACh\"[tiab] AND (cholinergic[tiab] OR muscarinic[tiab] OR nicotinic[tiab] OR acetylcholine[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "oxytocin",
+    "group": "neuropeptide",
+    "query": "((\"oxytocin\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "vasopressin",
+    "group": "neuropeptide",
+    "query": "((\"vasopressin\"[tiab] OR \"arginine vasopressin\"[tiab] OR (\"AVP\"[tiab] AND (vasopressin[tiab] OR neuropeptide[tiab] OR hypothalam*[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "substance P",
+    "group": "neuropeptide",
+    "query": "((\"substance P\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "cholecystokinin",
+    "group": "neuropeptide",
+    "query": "((\"cholecystokinin\"[tiab] OR (\"CCK\"[tiab] AND (cholecystokinin[tiab] OR neuropeptide[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "neuropeptide Y",
+    "group": "neuropeptide",
+    "query": "((\"neuropeptide Y\"[tiab] OR (\"NPY\"[tiab] AND (neuropeptide[tiab] OR Y receptor[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "galanin",
+    "group": "neuropeptide",
+    "query": "((\"galanin\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "somatostatin",
+    "group": "neuropeptide",
+    "query": "((\"somatostatin\"[tiab] OR (\"SST\"[tiab] AND (somatostatin[tiab] OR neuropeptide[tiab] OR interneuron*[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "neurotensin",
+    "group": "neuropeptide",
+    "query": "((\"neurotensin\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "vasoactive intestinal peptide",
+    "group": "neuropeptide",
+    "query": "((\"vasoactive intestinal peptide\"[tiab] OR (\"VIP\"[tiab] AND (vasoactive[tiab] OR intestinal[tiab] OR neuropeptide[tiab] OR receptor[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "calcitonin gene-related peptide",
+    "group": "neuropeptide",
+    "query": "((\"calcitonin gene-related peptide\"[tiab] OR \"calcitonin gene related peptide\"[tiab] OR (\"CGRP\"[tiab] AND (calcitonin[tiab] OR migraine[tiab] OR peptide[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "corticotropin-releasing factor",
+    "group": "neuropeptide",
+    "query": "((\"corticotropin-releasing factor\"[tiab] OR \"corticotropin releasing factor\"[tiab] OR \"corticotropin-releasing hormone\"[tiab] OR \"corticotropin releasing hormone\"[tiab] OR (\"CRH\"[tiab] AND (corticotropin[tiab] OR stress[tiab] OR releasing[tiab])) OR (\"CRF\"[tiab] AND (corticotropin[tiab] OR stress[tiab] OR releasing[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "orexin",
+    "group": "neuropeptide",
+    "query": "((\"orexin\"[tiab] OR \"orexin A\"[tiab] OR \"orexin B\"[tiab] OR \"hypocretin\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "melanin-concentrating hormone",
+    "group": "neuropeptide",
+    "query": "((\"melanin-concentrating hormone\"[tiab] OR \"melanin concentrating hormone\"[tiab] OR (\"MCH\"[tiab] AND (melanin[tiab] OR hypothalam*[tiab] OR feeding[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "kisspeptin",
+    "group": "neuropeptide",
+    "query": "((\"kisspeptin\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "gonadotropin-releasing hormone",
+    "group": "neuropeptide",
+    "query": "((\"gonadotropin-releasing hormone\"[tiab] OR \"gonadotropin releasing hormone\"[tiab] OR \"luteinizing hormone-releasing hormone\"[tiab] OR (\"GnRH\"[tiab] AND (gonadotropin[tiab] OR pituitary[tiab] OR hypothalam*[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "thyrotropin-releasing hormone",
+    "group": "neuropeptide",
+    "query": "((\"thyrotropin-releasing hormone\"[tiab] OR \"thyrotropin releasing hormone\"[tiab] OR (\"TRH\"[tiab] AND (thyrotropin[tiab] OR releasing[tiab] OR hypothalam*[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "enkephalin",
+    "group": "opioid peptide",
+    "query": "((\"enkephalin\"[tiab] OR \"enkephalins\"[tiab] OR \"leu-enkephalin\"[tiab] OR \"met-enkephalin\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "endorphin",
+    "group": "opioid peptide",
+    "query": "((\"endorphin\"[tiab] OR \"endorphins\"[tiab] OR \"beta-endorphin\"[tiab] OR \"\u03b2-endorphin\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "dynorphin",
+    "group": "opioid peptide",
+    "query": "((\"dynorphin\"[tiab] OR \"dynorphins\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "nitric oxide",
+    "group": "gasotransmitter",
+    "query": "((\"nitric oxide\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "carbon monoxide",
+    "group": "gasotransmitter",
+    "query": "((\"carbon monoxide\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "hydrogen sulfide",
+    "group": "gasotransmitter",
+    "query": "((\"hydrogen sulfide\"[tiab] OR (\"H2S\"[tiab] AND (gasotransmitter[tiab] OR signaling[tiab] OR sulfide[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "ATP",
+    "group": "purinergic",
+    "query": "((\"adenosine triphosphate\"[tiab] OR (\"ATP\"[tiab] AND (purinergic[tiab] OR P2X[tiab] OR P2Y[tiab] OR neurotransmit*[tiab] OR synap*[tiab])))) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "adenosine",
+    "group": "purinergic",
+    "query": "((\"adenosine\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  },
+  {
+    "name": "endocannabinoid",
+    "group": "lipid",
+    "query": "((\"endocannabinoid\"[tiab] OR \"endocannabinoids\"[tiab] OR \"anandamide\"[tiab] OR \"arachidonoylethanolamide\"[tiab] OR \"2-arachidonoylglycerol\"[tiab] OR \"2-AG\"[tiab])) AND (brain[tiab] OR neuron*[tiab] OR neural[tiab] OR synap*[tiab] OR neurotransmit*[tiab] OR neuromodulat*[tiab] OR CNS[tiab] OR \"central nervous system\"[tiab]) AND (\"2015\"[PDAT] : \"2025\"[PDAT])"
+  }
+]
